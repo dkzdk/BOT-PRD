@@ -1,0 +1,31 @@
+
+{
+  "token": "",
+  "clientId": "1502454844412137563",
+  "guildId": "1502285767463014473",
+
+  "authorizedRoles": [
+    "1502285768360595583"
+  ],
+
+  "hierarchyChannelId": "1502285769560162377",
+  "hierarchyMessageId": "",
+
+  "ticketCategoryId": "1502285769354772506",
+  "ticketStaffRoleId": "1502285768264126575",
+
+  "roles": {
+    "Soldado": "ID",
+    "Cabo": "ID",
+    "3º Sargento": "ID",
+    "2º Sargento": "ID",
+    "1º Sargento": "ID",
+    "Subtenente": "ID",
+    "2º Tenente": "ID",
+    "1º Tenente": "ID",
+    "Capitão": "ID",
+    "Major": "ID",
+    "Tenente-Coronel": "ID",
+    "Coronel": "1502285768276840532"
+  }
+}
